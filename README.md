@@ -9,7 +9,7 @@
 ![Menu Page](img/menu.png)
 
 ### 3. About List
-![About List](img/abput.png)
+![About List](img/about.png)
 
 ### 4. Contact Page
 ![Contact Page](img/contact.png)
